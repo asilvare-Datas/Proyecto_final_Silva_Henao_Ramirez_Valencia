@@ -1,12 +1,9 @@
-# Bitácora individual de uso de inteligencia artificial
+# Bitácora Grupal de uso de inteligencia artificial
 
 **Proyecto:** Los embalses en tiempo de Niño  
 **Asignatura:** Cálculo Diferencial 2026-II  
 **Institución:** Universidad Nacional de Colombia, Sede Manizales  
-**Integrante:** Andrés Silva  
 **Equipo:** Andrés Silva, Gerónimo Ramírez, Mateo Henao y Warner Valencia
-
-> **Nota de transparencia:** Esta bitácora recoge los momentos de uso de IA que aparecen en el registro grupal del proyecto. La cronología de interacciones puede coincidir entre integrantes porque corresponde al trabajo del equipo. La reflexión individual del final debe ser revisada y completada por cada estudiante según su participación real; no se atribuyen tareas individuales que no estén documentadas.
 
 ## 1. Registro de uso
 
@@ -35,17 +32,3 @@ Entre las verificaciones importantes estuvieron:
 - Explicar que la derivada es una tasa instantánea estimada por el modelo, mientras que las diferencias entre meses son tasas promedio.
 - Limitar la interpretación del modelo cuadrático al intervalo de julio de 2023 a abril de 2024.
 - Revisar las celdas, los cálculos y las gráficas del notebook antes de entregar el proyecto.
-
-## 3. Reflexión individual del integrante
-
-**Esta sección debe completarla y aprobarla el estudiante cuyo nombre aparece en la portada.** No debe dejarse como una afirmación automática ni atribuirse actividades que no realizó.
-
-- **Mi participación concreta en el proyecto:** [Describe qué datos, cálculos, código, gráficas, redacción o revisión realizaste.]
-- **Una sugerencia de IA que me resultó útil y por qué:** [Explica una sugerencia específica.]
-- **Una respuesta o sugerencia de IA que revisé, corregí o no acepté:** [Describe qué verificaste y cómo lo resolviste.]
-- **Qué aprendí sobre el uso responsable de IA:** [Explica cómo contrastaste las respuestas y qué decisiones quedaron bajo responsabilidad del equipo.]
-- **Qué haría diferente en un próximo proyecto:** [Escribe una mejora concreta.]
-
-## 4. Declaración
-
-Declaro que revisaré esta bitácora para asegurar que la descripción de las interacciones grupales y mi reflexión individual correspondan al proceso en el que participé. La IA fue una herramienta de apoyo; la selección de datos, las decisiones metodológicas, la validación de resultados y la responsabilidad sobre el trabajo entregado corresponden al equipo y a sus integrantes.
