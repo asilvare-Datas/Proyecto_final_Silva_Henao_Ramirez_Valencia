@@ -23,7 +23,3 @@
 - **Documento:** IDEAM, *Boletín de Seguimiento a las Condiciones Hidrológicas* (octubre de 2026), página impresa 10.
 - **Uso en el proyecto:** el valor inferior al 40 % se utiliza como referencia de “nivel bajo”. Se aplica al promedio agregado del SIN únicamente como criterio analítico del proyecto; no se presenta como una alerta oficial automática del sistema nacional.
 - **Enlace:** https://www.ideam.gov.co/file-download/download/public/24090
-
-## Fecha de preparación
-
-La ficha describe la procedencia y el tratamiento del CSV incluido en esta carpeta. La fecha de preparación de esta versión del proyecto es 19 de noviembre de 2026.
