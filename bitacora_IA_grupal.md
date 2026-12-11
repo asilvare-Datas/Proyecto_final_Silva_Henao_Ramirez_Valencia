@@ -4,6 +4,7 @@
 **Asignatura:** Cálculo Diferencial 2026-II  
 **Institución:** Universidad Nacional de Colombia, Sede Manizales  
 **Equipo:** Andrés Silva, Gerónimo Ramírez, Mateo Henao y Warner Valencia
+**Herramienta IA:** Claude (Anthropic) y Chat GPT (OpenAI)
 
 ## 1. Registro de uso
 
