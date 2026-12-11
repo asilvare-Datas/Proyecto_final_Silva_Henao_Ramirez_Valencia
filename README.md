@@ -35,7 +35,7 @@ La fuente es mensual, por lo que no permite confirmar el día exacto. El primer 
 - `datos/embalses_nivel_util_2020_2024.csv`: datos congelados.
 - `datos/FUENTES.md`: fuente, procedencia, umbral y método de limpieza.
 - `bitacora_decisiones.md`: borrador de decisiones para que el equipo lo revise y defienda.
-- `predicciones/`: indicaciones para agregar evidencias manuscritas auténticas.
+- `predicciones/`: predicciones, derivada a mano
 
 ## Ejecución
 
