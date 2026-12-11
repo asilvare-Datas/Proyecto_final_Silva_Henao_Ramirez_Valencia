@@ -13,16 +13,6 @@
 - **Procedencia:** el CSV es una transcripción de la tabla publicada en el boletín, organizada en formato largo para el análisis. No es el archivo crudo descargado directamente del portal de XM.
 - **Enlace:** https://docs.upme.gov.co/SIMEC/Boletin-estadistico/Boletin_Estadistico_2020-2024_S1VF_Abril_VFD-07abr25.pdf
 
-## Regla de limpieza
-
-1. Convertir `fecha` a fecha calendario y `nivel_util_pct` a dato numérico.
-2. Ordenar cronológicamente.
-3. Verificar que no existan fechas inválidas, meses duplicados, valores faltantes o porcentajes fuera del rango físico [0, 100].
-4. Verificar que estén presentes los 60 meses consecutivos.
-5. No interpolar, suavizar ni eliminar observaciones válidas.
-
-El notebook realiza estas comprobaciones con `assert`. En esta versión se obtienen 60 registros, sin fechas inválidas, valores faltantes, duplicados ni porcentajes fuera del rango.
-
 ## Contexto de El Niño
 
 - **Documento:** IDEAM, *Informe del Estado del Ambiente y los Recursos Naturales Renovables 2024*, sección dedicada a El Niño 2023–2024.
