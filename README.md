@@ -5,7 +5,7 @@
 
 ## Pregunta
 
-**¿Con qué rapidez se vacían los embalses del país y cuándo cruzarían un nivel de alerta?**
+**¿Con qué rapidez se vacían los embalses hidroelectricos del país y cuándo cruzarían un nivel de alerta?**
 
 Se concreta en el porcentaje promedio mensual del volumen útil agregado del Sistema Interconectado Nacional (SIN) durante El Niño 2023–2024. La ventana modelada es julio de 2023–abril de 2024 (diez observaciones mensuales consecutivas). El 40 % se usa como referencia de **nivel bajo** según el IDEAM, no como alerta oficial del agregado nacional.
 
