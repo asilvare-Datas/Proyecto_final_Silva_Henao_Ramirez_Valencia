@@ -19,7 +19,7 @@
 | 8. Punto t = 8 | El equipo justificó `t = 8` como el momento del cruce. | La IA señaló que, según los datos observados, el nivel pasa de 50,2 % en febrero a 36,8 % en marzo, mientras que el modelo estima el cruce entre marzo y abril según la parametrización temporal usada. | Se revisó la interpretación para distinguir el primer promedio mensual observado bajo 40 % de la fecha aproximada calculada por el modelo. |
 | 9. Evaluación | El equipo solicitó una evaluación del cuaderno completo. | La IA recorrió los criterios de la rúbrica y propuso siete mejoras. | Las recomendaciones se tomaron como observaciones para revisar el cuaderno, no como sustituto de la revisión del equipo. |
 | 10. Bitácora de decisiones | El equipo compartió un borrador de la bitácora. | La IA señaló cinco decisiones mejorables y dos aspectos que faltaban. | Se utilizó la revisión para identificar decisiones que debían explicitarse y documentarse mejor. |
-| 11. Cambios al cuaderno | El equipo pidió agregar el punto `t₀` y usar el día 15 como ancla para convertir el tiempo decimal en fecha. | La IA incorporó tres celdas y comprobó la ejecución completa del cuaderno. | El equipo debe revisar el contenido y las salidas finales para confirmar que representan sus decisiones y cálculos. |
+
 
 ## 2. Uso responsable y verificación
 
