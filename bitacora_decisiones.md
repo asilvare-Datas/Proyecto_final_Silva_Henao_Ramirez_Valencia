@@ -1,4 +1,4 @@
-# Bitácora de decisiones del equipo — borrador para validar
+# Bitácora de decisiones del equipo
 
 > Este archivo propone decisiones coherentes con los datos y el análisis del cuaderno. Los integrantes deben revisar si realmente las adoptan, incorporar las alternativas que discutieron y corregir las razones para que reflejen su propio proceso. No se debe presentar como acta de acuerdos que no ocurrieron.
 
