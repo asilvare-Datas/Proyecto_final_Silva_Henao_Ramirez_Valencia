@@ -34,7 +34,6 @@ La fuente es mensual, por lo que no permite confirmar el día exacto. El primer 
 - `proyecto.ipynb`: cuaderno de laboratorio, organizado en celdas alternadas de explicación, código y preguntas de interpretación, siguiendo el estilo del cuaderno de referencia. Incluye P1–P6.
 - `datos/embalses_nivel_util_2020_2024.csv`: datos congelados.
 - `datos/FUENTES.md`: fuente, procedencia, umbral y método de limpieza.
-- `datos/CHECKSUM_SHA256.txt`: huella SHA-256 del CSV.
 - `bitacora_decisiones.md`: borrador de decisiones para que el equipo lo revise y defienda.
 - `predicciones/`: indicaciones para agregar evidencias manuscritas auténticas.
 
