@@ -36,7 +36,7 @@ La fuente es mensual, por lo que no permite confirmar el día exacto. El primer 
 - `datos/FUENTES.md`: fuente, procedencia, umbral y método de limpieza.
 - `datos/CHECKSUM_SHA256.txt`: huella SHA-256 del CSV.
 - `bitacora_decisiones.md`: borrador de decisiones para que el equipo lo revise y defienda.
-- `predicciones/LEEME.md`: indicaciones para agregar evidencias manuscritas auténticas.
+- `predicciones/`: indicaciones para agregar evidencias manuscritas auténticas.
 
 ## Ejecución
 
